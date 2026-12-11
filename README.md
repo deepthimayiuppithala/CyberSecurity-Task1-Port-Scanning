@@ -6,7 +6,7 @@ The objective of this task is to discover active devices and open ports in a loc
 
 2. Tools Used
 - Kali Linux
-- Nmap 7.99.1
+- Nmap 7.991
 - Wireshark (optional; not used in this scan)
 - xsltproc (to convert XML scan results into HTML)
 
