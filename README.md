@@ -95,8 +95,9 @@ Identified active hosts, open ports and associated services. Saved scan results 
 
 This task helped develop basic knowledge of network reconnaissance, port scanning and network security.
 
-8. Repository Contents
+## 8. Repository Contents
 
+- screenshots/ – Screenshots of Nmap version, IP configuration, host discovery and scan results.
 - scan_results.txt – Text scan output.
 - scan_results.xml – XML scan output.
 - scan_results.html – HTML scan report.
