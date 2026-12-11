@@ -67,6 +67,7 @@ Host discovery identified three active IP addresses:
 The targeted port scan identified the following open ports on 10.0.2.2:
 
 | Port | Service | Version |
+|------|---------|---------|
 | 80 | HTTP | Microsoft IIS 10.0 |
 | 135 | MSRPC | Microsoft Windows RPC |
 | 445 | Microsoft-DS | Not identified |
