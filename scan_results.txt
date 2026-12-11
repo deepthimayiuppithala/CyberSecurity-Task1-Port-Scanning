@@ -1,0 +1,23 @@
+# Nmap 7.991 scan initiated Fri Dec 11 12:29:58 2026 as: /usr/lib/nmap/nmap -sS -sV -oN scan_results.txt 10.0.2.2 10.0.2.3
+Nmap scan report for 10.0.2.2
+Host is up (0.0023s latency).
+Not shown: 995 filtered tcp ports (no-response)
+PORT     STATE SERVICE       VERSION
+80/tcp   open  http          Microsoft IIS httpd 10.0
+135/tcp  open  msrpc         Microsoft Windows RPC
+445/tcp  open  microsoft-ds?
+3306/tcp open  mysql         MySQL 8.0.46
+5357/tcp open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+MAC Address: 52:55:0A:00:02:02 (Unknown)
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Nmap scan report for 10.0.2.3
+Host is up (0.0026s latency).
+Not shown: 999 filtered tcp ports (net-unreach)
+PORT   STATE SERVICE VERSION
+53/tcp open  domain  Simple DNS Plus
+MAC Address: 52:55:0A:00:02:03 (Unknown)
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Dec 11 12:30:15 2026 -- 2 IP addresses (2 hosts up) scanned in 17.36 seconds
